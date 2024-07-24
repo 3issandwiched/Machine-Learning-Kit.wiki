@@ -15,7 +15,7 @@ Developed a comprehensive machine learning kit for monitoring various parameters
 ## Technologies Used
 - Raspberry Pi
 - Various sensors (e.g., temperature, humidity, air quality)
-- Python
+- Python, PyQt5
 - Machine Learning Algorithms (Regression, Decision Trees, Clustering, etc.)
 - Libraries (Scikit-learn, TensorFlow, NumPy, Pandas, Matplotlib, etc.)
 
