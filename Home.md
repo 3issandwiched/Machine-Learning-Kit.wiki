@@ -4,10 +4,13 @@
 Developed a comprehensive machine learning kit for monitoring various parameters using sensors. The kit was designed to be cross-platform and utilized Raspberry Pi for data collection and processing.
 
 ## Key Problems Solved
-1. Plant Health Monitoring
-2. Air Quality Assessment
-3. Motor Health Monitoring
-4. [Additional problems as needed]
+1. Motor Fault Detection
+2. Environmental Monitoring
+3. Power Consumption Prediction
+4. Altitude Estimation
+5. Object Detection and Tracking
+6. Plant Health Monitoring
+7. Indoor Climate Control
 
 ## Technologies Used
 - Raspberry Pi
